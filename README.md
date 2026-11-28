@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Aneesh Bhadauria</h1>
 <h3 align="center">A passionate fullstack developer from India , currently working as a Software Engineer at Tata Consultancy Services.</h3>
 
-- 🔭 I’m currently working on **Pickled - A Tournament Management Platform**
+- 🔭 I’m currently working on **Smashark - A Tournament Management Platform** 
 
 - 🌱 I’m currently learning **Kotlin , Springboot , AWS , NextJS**
 
